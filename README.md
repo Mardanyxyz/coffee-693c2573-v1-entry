@@ -1,5 +1,9 @@
 # What an Empty Coffee Cup Would Text You at 3 PM
 
+[![make.fun · u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+[![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/Mardanyxyz/coffee-693c2573-v1-entry/rank.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+[![reward](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/Mardanyxyz/coffee-693c2573-v1-entry/reward.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+
 [![Python](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange.svg)](https://make.fun/c/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
