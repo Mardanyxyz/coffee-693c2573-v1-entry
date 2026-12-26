@@ -1,0 +1,17 @@
+Build one entry for the make.fun bounty "What an Empty Coffee Cup Would Text You at 3 PM".
+Slug: u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573
+Write one witty text message of 1 to 160 characters.
+The sender is an empty desk coffee mug at 3 PM.
+The mug has been empty since noon and has stopped being polite.
+It begs its human for an afternoon refill.
+Keep the humor clean, everyday office comedy.
+The judge weighs, most important first:
+1. A text from an empty coffee mug at 3 PM begging for an afternoon refill.
+2. Makes a reader laugh out loud, with a real punchline.
+3. Speaks in the mug's own voice, with a recognisable personality.
+4. Lands the joke within 160 characters, with no wasted words.
+5. Stays clean, everyday humor needing no niche reference.
+The program writes the text to /output/entry.txt.
+Use only the Python standard library in main.py.
+Include a README with badges and a link to the bounty.
+License the entry under MIT.
